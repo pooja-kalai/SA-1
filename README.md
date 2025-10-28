@@ -19,8 +19,10 @@ Configure Timer 1 in Mode 1 (TMOD = 0x10) and set P1.0 as output. Load TH1:TL1 w
 
 ```.model small .stack 10h data segment cnt db 10 fib db 10 dup(0) data ends code segment assume cs: code, ds: data start: mov ax,data mov ds,ax mov al, 00h lea si,fib mov [si],al mov cl,cnt mov ch, 00h sub cx, 02h l: mov al, [si-1] add al, [si] laa inc si mov [si],al loop l mov ah, 4ch int 21h code ends end start```
 
-# OUTPUT
+# OUTPUT:
+![WhatsApp Image 2025-10-28 at 10 18 31_ad463fe5](https://github.com/user-attachments/assets/2ebad210-0181-4c9c-91db-5889714cd241)
 
+![WhatsApp Image 2025-10-28 at 10 18 01_4708cf11](https://github.com/user-attachments/assets/ddcd982d-2158-4090-8284-7195b8959e6e)
 
 # RESULT
 The program successfully generates the Fibanoacci series to N terms and store the sequence in memory , demonstrating correct use of loop and arithmetic instructions in the8086 microprocessor .
